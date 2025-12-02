@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # Judul aplikasi
-st.title('📊 Aplikasi Visualisasi Data Sederhana dengan Streamlit')
+st.title('📊 Aplikasi Visualisasi Data Sederhana dengan Streamlit by Muchammad Alvi Nur Fahmi')
 st.markdown('---')
 
 # Membuat data dummy
@@ -57,4 +57,5 @@ min_nilai = st.sidebar.slider('Filter Nilai Minimum', min_value=0, max_value=100
 df_filtered = df[df['Nilai'] >= min_nilai]
 
 st.header(f'Data Setelah Filter (Nilai >= {min_nilai})')
+
 st.dataframe(df_filtered)
